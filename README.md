@@ -41,7 +41,7 @@ ollama pull gemini-3-flash-preview
 
 ## 🚀 Kullanım
 
-Uygulamayı başlatmak için terminale şu komutu yazın:
+Uygulamayı başlatmak için terminale şu komutu yazın\:
 
 ```bash
 python main.py
