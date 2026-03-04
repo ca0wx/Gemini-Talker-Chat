@@ -1,0 +1,5 @@
+ollama
+edge_tts
+asyncio
+os
+playsound3
