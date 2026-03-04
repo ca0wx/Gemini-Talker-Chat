@@ -1,5 +1,3 @@
----
-
 # Gemini Talker Chat 🎙️🤖
 
 **Gemini Talker Chat**, Google'ın güçlü Gemini dil modelini (Ollama üzerinden) kullanarak yazdıklarınıza sesli cevap veren, minimalist bir Python tabanlı sohbet asistanıdır. Microsoft Edge TTS motoru sayesinde kulağa doğal gelen bir Türkçe ses deneyimi sunar.
@@ -41,7 +39,7 @@ ollama pull gemini-3-flash-preview
 
 ## 🚀 Kullanım
 
-Uygulamayı başlatmak için terminale şu komutu yazın\:
+Uygulamayı başlatmak için terminale şu komutu yazın:
 
 ```bash
 python main.py
